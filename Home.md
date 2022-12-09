@@ -12,3 +12,6 @@ This script provides approximate row counts using sys.objects, sys.indexes and d
 ### Example-UnionQuerySum.sql
 
 ### Example-UpdateOneTableFromAnother.sql
+
+### Example-TableSizeQueryWithStartDate.sql
+This script returns a list of table names with create date, schema name, row counts, used size in megabytes and total size in megabytes.
