@@ -8,8 +8,10 @@ inserts a handful of records in each.
 This script provides approximate row counts using sys.objects, sys.indexes and dm_db_partition stats.  This script should be used on large databases when an exact row count is not needed.
 
 ### Example-SchemaSizesInADatabase.sql
+This script returns the size of each schema of a database in megabytes.
 
 ### Example-UnionQuerySum.sql
+This script sums the result of a union query.
 
 ### Example-UpdateOneTableFromAnother.sql
 
