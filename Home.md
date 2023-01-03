@@ -22,4 +22,7 @@ This script returns a list of table names with create date, schema name, row cou
 This script coverts a standard SQL datetime column to ISO 8601 format.
 
 ### Example-GenerateRandomDates.sql
-This script returns a random date in a range using datediff, dateadd and rand().
+This script returns a pseudo random date in a range using datediff, dateadd and rand()
+
+### Example-GenerateRandomDollarAmounts.sql
+This script returns pseudo random dollar amounts between a user specified limit.
