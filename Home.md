@@ -27,5 +27,5 @@ This script returns a pseudo random date in a range using datediff, dateadd and 
 ### Example-GenerateRandomDollarAmounts.sql
 This script returns pseudo random dollar amounts between a user specified limit.
 
-###Example-GeocodeDecimalLatitudeLongitude.sql
+### Example-GeocodeDecimalLatitudeLongitude.sql
 This script geocodes a point stored in decimal format.
